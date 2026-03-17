@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONGLAB - 보컬 분석 서비스</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-dark-navy { background-color: #0a192f; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/80 backdrop-blur-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+            <div class="text-xl font-black tracking-tighter text-blue-600">SONGLAB</div>
+            <a href="#apply-form" class="rounded-full bg-blue-600 px-5 py-2 text-sm font-bold text-white transition hover:bg-blue-700">무료 분석 신청</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-dark-navy pt-32 pb-20 lg:pt-48 lg:pb-40 text-white">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_-20%,_#1e3a8a,_transparent)] opacity-50"></div>
+        <div class="mx-auto max-w-7xl px-6">
+            <div class="relative z-10 grid gap-12 lg:grid-cols-2 lg:items-center">
+                <div>
+                    <div class="mb-6 inline-flex items-center rounded-full bg-blue-500/10 px-4 py-1.5 text-xs font-bold tracking-widest text-blue-400 ring-1 ring-inset ring-blue-500/20 uppercase">Vocal Analysis Service</div>
+                    <h1 class="text-4xl font-extrabold tracking-tight sm:text-6xl"><span class="text-blue-400">내 보컬 상태</span>를 확인하는 가장 빠른 방법</h1>
+                    <p class="mt-8 text-lg text-slate-300">음성 데이터를 바탕으로 발성 상태를 시각적으로 분석합니다. 성대 사용 패턴, 음역 연결, 호흡 유지, 공명 흐름 등을 구조적으로 확인하여 변화 흐름을 비교할 수 있도록 설계되었습니다.</p>
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <a href="#apply-form" class="rounded-full bg-blue-600 px-8 py-4 text-lg font-bold text-white transition hover:bg-blue-700">무료 분석 신청하기</a>
+                        <div class="flex items-center gap-4 rounded-full bg-white/5 px-6 py-3 ring-1 ring-white/10">
+                            <div class="text-sm">
+                                <span class="block font-bold text-white">총괄 자문 : 박호산</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-wider">Lead Vocal Director</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="relative mx-auto max-w-lg">
+                        <div class="absolute -inset-4 rounded-[40px] bg-blue-500/20 blur-3xl"></div>
+                        <div class="relative rounded-[32px] border border-white/10 bg-white/5 p-2 backdrop-blur-sm shadow-2xl transform rotate-3 hover:rotate-0 transition-all duration-700">
+                            <div class="rounded-[24px] overflow-y-auto bg-white shadow-inner h-[500px] custom-scrollbar">
+                                <img src="vocal-report-preview.png" alt="SONGLAB Vocal Report Preview" class="w-full h-auto">
+                            </div>
+                            <div class="absolute bottom-6 right-6 rounded-full bg-blue-600 px-3 py-1 text-[10px] font-bold text-white animate-bounce">
+                                Scroll to View
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Explanation -->
+    <section class="py-24 bg-white">
+        <div class="mx-auto max-w-7xl px-6">
+            <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">SONGLAB은 무엇을 분석하나요?</h2>
+            <div class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="rounded-3xl border border-slate-100 bg-slate-50 p-8">
+                    <h3 class="text-xl font-bold text-slate-900">성대 사용 패턴</h3>
+                    <p class="mt-4 text-slate-600">성대 접촉과 진동의<br/>균형을 분석합니다.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-100 bg-slate-50 p-8">
+                    <h3 class="text-xl font-bold text-slate-900">음역 연결 상태</h3>
+                    <p class="mt-4 text-slate-600">저음에서 고음까지의<br/>연결 부드러움을 확인합니다.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-100 bg-slate-50 p-8">
+                    <h3 class="text-xl font-bold text-slate-900">호흡 유지 경향</h3>
+                    <p class="mt-4 text-slate-600">안정적인 공기 유출과<br/>유지 능력을 측정합니다.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-100 bg-slate-50 p-8">
+                    <h3 class="text-xl font-bold text-slate-900">공명 흐름 및 밸런스</h3>
+                    <p class="mt-4 text-slate-600">소리의 질감과 공명<br/>위치의 변화를 시각화합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="py-24 bg-slate-50">
+        <div class="mx-auto max-w-7xl px-6 text-center">
+            <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">왜 SONGLAB을 믿을 수 있나요?</h2>
+            <div class="mt-16 grid gap-8 md:grid-cols-3">
+                <div class="rounded-3xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
+                    <h3 class="text-xl font-bold text-slate-900">데이터 기반 분석</h3>
+                    <p class="mt-4 text-slate-600">녹음 음성을 고정밀 분석<br/>알고리즘을 통해 시각화합니다.</p>
+                </div>
+                <div class="rounded-3xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
+                    <h3 class="text-xl font-bold text-slate-900">보컬 트레이닝 관점</h3>
+                    <p class="mt-4 text-slate-600">실제 레슨 현장에서 필요한<br/>핵심 포인트를 해석에 반영합니다.</p>
+                </div>
+                <div class="rounded-3xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
+                    <h3 class="text-xl font-bold text-slate-900">변화 비교에 최적화</h3>
+                    <p class="mt-4 text-slate-600">일회성 평가보다 전후 변화를<br/>정량적으로 비교하기에 유리합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advisor Section -->
+    <section class="py-24 bg-white">
+        <div class="mx-auto max-w-7xl px-6">
+            <div class="overflow-hidden rounded-[40px] bg-slate-900 shadow-2xl p-10 lg:p-20 text-white">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <div>
+                        <span class="text-sm font-bold tracking-widest text-blue-400 uppercase">Expertise</span>
+                        <h2 class="mt-4 text-4xl font-bold">총괄 자문: 박호산</h2>
+                        <p class="mt-6 text-lg text-slate-400" style="word-break: keep-all;">SONGLAB은 실전 보컬 트레이닝 관점을 반영하기 위해 현장 경험이 풍부한 박호산 보컬 트레이너의 총괄 자문을 바탕으로 설계되었습니다.</p>
+                        <ul class="mt-10 space-y-4 text-slate-300">
+                            <li>• 미국 SRVS 발성 지도자 과정 이수</li>
+                            <li>• 국제 발성 협회 SLS Certified Instructor Level 3</li>
+                            <li>• 다수 엔터테인먼트 및 아티스트 지도</li>
+                        </ul>
+                        <button 
+                            onclick="toggleCareer()"
+                            class="mt-10 text-sm font-bold text-blue-400 hover:text-blue-300 transition underline underline-offset-8"
+                            id="career-btn"
+                        >
+                            자문 경력 상세 이미지 보기
+                        </button>
+                        <div id="career-img" class="hidden mt-8 rounded-3xl overflow-hidden ring-1 ring-white/10">
+                            <img src="park-hosan-career.png" alt="Park Ho-san Detailed Career" class="w-full h-auto">
+                        </div>
+                        <script>
+                            function toggleCareer() {
+                                const img = document.getElementById('career-img');
+                                const btn = document.getElementById('career-btn');
+                                if (img.classList.contains('hidden')) {
+                                    img.classList.remove('hidden');
+                                    btn.innerText = '상세 경력 닫기';
+                                } else {
+                                    img.classList.add('hidden');
+                                    btn.innerText = '자문 경력 상세 이미지 보기';
+                                }
+                            }
+                        </script>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <div class="relative aspect-square w-full max-w-xs overflow-hidden rounded-full ring-8 ring-slate-900/50">
+                            <img src="park-hosan.jpg" alt="Park Ho-san" class="h-full w-full object-cover grayscale contrast-125">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Result Preview -->
+    <section class="py-24 bg-slate-50">
+        <div class="mx-auto max-w-7xl px-6 text-center">
+            <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">제출하면 이런 정보를 받을 수 있습니다</h2>
+            <div class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="rounded-3xl border border-slate-200 bg-white p-8 transition hover:scale-105 duration-300">
+                    <div class="mb-4 h-2 w-12 rounded-full bg-blue-600 mx-auto"></div>
+                    <h3 class="text-lg font-bold text-slate-900">발성 상태 요약</h3>
+                    <p class="mt-3 text-sm text-slate-500 leading-relaxed">현재 전반적인 보컬 상태를<br/>요약 제공</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-8 transition hover:scale-105 duration-300">
+                    <div class="mb-4 h-2 w-12 rounded-full bg-blue-600 mx-auto"></div>
+                    <h3 class="text-lg font-bold text-slate-900">음역 연결 흐름</h3>
+                    <p class="mt-3 text-sm text-slate-500 leading-relaxed">스케일 구간별<br/>보컬 밸런스 시각화</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-8 transition hover:scale-105 duration-300">
+                    <div class="mb-4 h-2 w-12 rounded-full bg-blue-600 mx-auto"></div>
+                    <h3 class="text-lg font-bold text-slate-900">보컬 사용 경향</h3>
+                    <p class="mt-3 text-sm text-slate-500 leading-relaxed">호흡과 공명의<br/>주된 사용 습관 분석</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-8 transition hover:scale-105 duration-300">
+                    <div class="mb-4 h-2 w-12 rounded-full bg-blue-600 mx-auto"></div>
+                    <h3 class="text-lg font-bold text-slate-900">개선 포인트 방향</h3>
+                    <p class="mt-3 text-sm text-slate-500 leading-relaxed">성장을 위한<br/>구체적인 가이드 제시</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendation -->
+    <section class="py-24 bg-white">
+        <div class="mx-auto max-w-4xl px-6 text-center">
+            <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">이런 분들께 추천합니다</h2>
+            <ul class="mt-12 space-y-4 text-left inline-block">
+                <li>✓ 내 목 상태를 객관적으로 보고 싶은 사람</li>
+                <li>✓ 혼자 연습하는데 방향이 안 잡히는 사람</li>
+                <li>✓ 레슨 전 현재 상태를 먼저 확인하고 싶은 사람</li>
+                <li>✓ 전후 변화를 비교하고 싶은 사람</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section id="apply-form" class="py-24 bg-dark-navy text-white text-center">
+        <div class="mx-auto max-w-2xl px-6">
+            <h2 class="text-3xl font-bold sm:text-4xl">무료 보컬 분석 신청</h2>
+            <p class="mt-6 text-slate-400">지금 바로 데이터를 통한 보컬 분석을 경험하세요.</p>
+            <div class="mt-10 rounded-3xl bg-white/5 p-8 text-left border border-white/10">
+                <p class="text-sm text-slate-400 mb-6">※ 본 화면은 정적 인덱스 파일입니다. 실제 기능은 React 앱에서 작동합니다.</p>
+                <div class="space-y-4">
+                    <input type="text" placeholder="이름" class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3">
+                    <input type="tel" placeholder="연락처" class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3">
+                    <button class="w-full rounded-xl bg-blue-600 py-4 font-bold text-white transition hover:bg-blue-700">분석 시작하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-12 text-center text-slate-500 text-sm">
+        <div class="text-2xl font-black text-blue-600 mb-6">SONGLAB</div>
+        <p>© 2024 SONGLAB. All rights reserved.</p>
+    </footer>
+</body>
+</html>
